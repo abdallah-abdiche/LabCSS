@@ -1,0 +1,13 @@
+body {
+    background: #222;
+    color: white;
+    font-family: Arial;
+}
+
+h1 {
+    color: rgb(0, 117, 250);
+}
+
+input[name="csrf"] {
+    border: 3px solid rgb(255, 0, 0);
+}
